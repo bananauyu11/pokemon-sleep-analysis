@@ -1930,4 +1930,30 @@ export const CHAT_IMPORTED_ENTRIES: PokemonEntry[] = [
     adopted: false,
     imageFileName: '',
   }),
+  // 2026-11-29 チャットに貼り付けられたキャタピー(Lv.14, SP411, ゆうかん)の
+  // スクリーンショットから画像を直接目視して登録。これまでのキャタピーとは別個体。
+  // 出会ったフィールドはゴールド旧発電所。食材はスロット1があまいミツ、
+  // スロット2があんみんトマト、スロット3がワカクサ大豆。
+  entry({
+    id: 'chat-import-kyatapii-20261129',
+    speciesId: 'キャタピー',
+    speciesName: 'キャタピー',
+    level: 14,
+    nature: 'ゆうかん',
+    medal: 'none',
+    caughtDate: '2026-11-29',
+    capturedTime: '',
+    subSkills: [
+      { level: 10, skill: '食材確率アップS' },
+      { level: 25, skill: 'おてつだいスピードS' },
+      { level: 50, skill: 'スキル確率アップS' },
+      { level: 70, skill: '最大所持数アップS' },
+      { level: 80, skill: 'スキル確率アップM' },
+    ],
+    ingredients: ['あまいミツ', 'あんみんトマト', 'ワカクサ大豆'],
+    specialty: 'berry',
+    berry: 'ラムのみ',
+    adopted: false,
+    imageFileName: '',
+  }),
 ];
