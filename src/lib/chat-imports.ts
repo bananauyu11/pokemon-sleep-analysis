@@ -2032,4 +2032,30 @@ export const CHAT_IMPORTED_ENTRIES: PokemonEntry[] = [
     adopted: false,
     imageFileName: '',
   }),
+  // 2026-12-01 チャットに貼り付けられたピンプク(Lv.13, SP440, ずぶとい)の
+  // スクリーンショットから画像を直接目視して登録。これまでのピンプクとは別個体。
+  // 出会ったフィールドはアンバー渓谷。食材はスロット1・2がとくせんエッグ、
+  // スロット3がほっこりポテト。
+  entry({
+    id: 'chat-import-pinpuku-20261201',
+    speciesId: 'ピンプク',
+    speciesName: 'ピンプク',
+    level: 13,
+    nature: 'ずぶとい',
+    medal: 'none',
+    caughtDate: '2026-12-01',
+    capturedTime: '',
+    subSkills: [
+      { level: 10, skill: 'きのみの数S' },
+      { level: 25, skill: 'おてつだいスピードM' },
+      { level: 50, skill: 'おてつだいスピードS' },
+      { level: 70, skill: 'スキル確率アップS' },
+      { level: 80, skill: '食材確率アップS' },
+    ],
+    ingredients: ['とくせんエッグ', 'とくせんエッグ', 'ほっこりポテト'],
+    specialty: 'ingredient',
+    berry: 'キーのみ',
+    adopted: false,
+    imageFileName: '',
+  }),
 ];
