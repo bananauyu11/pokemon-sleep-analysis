@@ -1956,4 +1956,30 @@ export const CHAT_IMPORTED_ENTRIES: PokemonEntry[] = [
     adopted: false,
     imageFileName: '',
   }),
+  // 2026-12-03 チャットに貼り付けられたナックラー(Lv.14, SP429, おだやか)の
+  // スクリーンショットから画像を直接目視して登録。これまでのナックラーとは別個体。
+  // 出会ったフィールドはアンバー渓谷。食材はスロット1がつやつやアボカド、
+  // スロット2・3がげきからハーブ。
+  entry({
+    id: 'chat-import-nakkuraa-20261203',
+    speciesId: 'ナックラー',
+    speciesName: 'ナックラー',
+    level: 14,
+    nature: 'おだやか',
+    medal: 'none',
+    caughtDate: '2026-12-03',
+    capturedTime: '',
+    subSkills: [
+      { level: 10, skill: 'げんき回復ボーナス' },
+      { level: 25, skill: 'きのみの数S' },
+      { level: 50, skill: '最大所持数アップL' },
+      { level: 70, skill: '最大所持数アップS' },
+      { level: 80, skill: 'おてつだいボーナス' },
+    ],
+    ingredients: ['つやつやアボカド', 'げきからハーブ', 'げきからハーブ'],
+    specialty: 'ingredient',
+    berry: 'フィラのみ',
+    adopted: false,
+    imageFileName: '',
+  }),
 ];
