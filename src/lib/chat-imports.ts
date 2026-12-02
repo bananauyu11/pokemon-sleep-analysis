@@ -1982,4 +1982,54 @@ export const CHAT_IMPORTED_ENTRIES: PokemonEntry[] = [
     adopted: false,
     imageFileName: '',
   }),
+  // 2026-12-01/02 チャットに貼り付けられたナックラー(Lv.14, SP450, すなお)と
+  // ピンプク(Lv.14, SP377, せっかち)のスクリーンショットから画像を直接目視して登録。
+  // 出会ったフィールドはどちらもアンバー渓谷。ナックラーはSP450・まじめの個体とは
+  // 性格・サブスキルが異なる別個体。食材はナックラーがつやつやアボカド /
+  // げきからハーブ / げきからハーブ、ピンプクがとくせんエッグ / とくせんエッグ /
+  // ほっこりポテト。
+  entry({
+    id: 'chat-import-nakkuraa-20261201',
+    speciesId: 'ナックラー',
+    speciesName: 'ナックラー',
+    level: 14,
+    nature: 'すなお',
+    medal: 'none',
+    caughtDate: '2026-12-01',
+    capturedTime: '',
+    subSkills: [
+      { level: 10, skill: 'げんき回復ボーナス' },
+      { level: 25, skill: '最大所持数アップS' },
+      { level: 50, skill: '最大所持数アップM' },
+      { level: 70, skill: 'スキル確率アップM' },
+      { level: 80, skill: 'おてつだいスピードM' },
+    ],
+    ingredients: ['つやつやアボカド', 'げきからハーブ', 'げきからハーブ'],
+    specialty: 'ingredient',
+    berry: 'フィラのみ',
+    adopted: false,
+    imageFileName: '',
+  }),
+  entry({
+    id: 'chat-import-pinpuku-20261202',
+    speciesId: 'ピンプク',
+    speciesName: 'ピンプク',
+    level: 14,
+    nature: 'せっかち',
+    medal: 'none',
+    caughtDate: '2026-12-02',
+    capturedTime: '',
+    subSkills: [
+      { level: 10, skill: 'リサーチEXPボーナス' },
+      { level: 25, skill: 'スキル確率アップS' },
+      { level: 50, skill: '最大所持数アップS' },
+      { level: 70, skill: 'おてつだいスピードS' },
+      { level: 80, skill: 'おてつだいスピードM' },
+    ],
+    ingredients: ['とくせんエッグ', 'とくせんエッグ', 'ほっこりポテト'],
+    specialty: 'ingredient',
+    berry: 'キーのみ',
+    adopted: false,
+    imageFileName: '',
+  }),
 ];
