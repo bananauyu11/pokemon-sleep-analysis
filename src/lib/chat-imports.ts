@@ -2058,4 +2058,53 @@ export const CHAT_IMPORTED_ENTRIES: PokemonEntry[] = [
     adopted: false,
     imageFileName: '',
   }),
+  // 2026-12-05 チャットに貼り付けられたタツベイ(Lv.14, SP524, うっかりや)と
+  // ヨーギラス(Lv.13, SP482, すなお)のスクリーンショットから画像を直接目視して登録。
+  // 出会ったフィールドはどちらもアンバー渓谷。ヨーギラスはこれまでの個体とは別個体。
+  // 食材はタツベイがほっこりポテト / あったかジンジャー / ほっこりポテト、
+  // ヨーギラスが3スロットともあったかジンジャー。
+  entry({
+    id: 'chat-import-tatsubei-20261205',
+    speciesId: 'タツベイ',
+    speciesName: 'タツベイ',
+    level: 14,
+    nature: 'うっかりや',
+    medal: 'none',
+    caughtDate: '2026-12-05',
+    capturedTime: '',
+    subSkills: [
+      { level: 10, skill: 'げんき回復ボーナス' },
+      { level: 25, skill: 'おてつだいスピードS' },
+      { level: 50, skill: '食材確率アップS' },
+      { level: 70, skill: '最大所持数アップS' },
+      { level: 80, skill: '最大所持数アップM' },
+    ],
+    ingredients: ['ほっこりポテト', 'あったかジンジャー', 'ほっこりポテト'],
+    specialty: 'berry',
+    berry: 'ヤチェのみ',
+    adopted: false,
+    imageFileName: '',
+  }),
+  entry({
+    id: 'chat-import-yoogirasu-20261205',
+    speciesId: 'ヨーギラス',
+    speciesName: 'ヨーギラス',
+    level: 13,
+    nature: 'すなお',
+    medal: 'none',
+    caughtDate: '2026-12-05',
+    capturedTime: '',
+    subSkills: [
+      { level: 10, skill: 'ゆめのかけらボーナス' },
+      { level: 25, skill: '最大所持数アップS' },
+      { level: 50, skill: 'おてつだいスピードM' },
+      { level: 70, skill: 'おてつだいスピードS' },
+      { level: 80, skill: 'スキル確率アップS' },
+    ],
+    ingredients: ['あったかジンジャー', 'あったかジンジャー', 'あったかジンジャー'],
+    specialty: 'ingredient',
+    berry: 'オボンのみ',
+    adopted: false,
+    imageFileName: '',
+  }),
 ];
