@@ -2156,4 +2156,29 @@ export const CHAT_IMPORTED_ENTRIES: PokemonEntry[] = [
     adopted: false,
     imageFileName: '',
   }),
+  // 2026-12-06 チャットに貼り付けられたナックラー(Lv.15, SP457, れいせい)の
+  // スクリーンショットから画像を直接目視して登録。これまでのナックラーとは別個体。
+  // 出会ったフィールドはアンバー渓谷。食材は3スロットともつやつやアボカド。
+  entry({
+    id: 'chat-import-nakkuraa-20261206',
+    speciesId: 'ナックラー',
+    speciesName: 'ナックラー',
+    level: 15,
+    nature: 'れいせい',
+    medal: 'none',
+    caughtDate: '2026-12-06',
+    capturedTime: '',
+    subSkills: [
+      { level: 10, skill: 'スキルレベルアップM' },
+      { level: 25, skill: '最大所持数アップS' },
+      { level: 50, skill: 'きのみの数S' },
+      { level: 70, skill: 'おてつだいスピードM' },
+      { level: 80, skill: '最大所持数アップM' },
+    ],
+    ingredients: ['つやつやアボカド', 'つやつやアボカド', 'つやつやアボカド'],
+    specialty: 'ingredient',
+    berry: 'フィラのみ',
+    adopted: false,
+    imageFileName: '',
+  }),
 ];
