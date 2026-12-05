@@ -2107,4 +2107,53 @@ export const CHAT_IMPORTED_ENTRIES: PokemonEntry[] = [
     adopted: false,
     imageFileName: '',
   }),
+  // 2026-12-04 チャットに貼り付けられたエレズン(Lv.14, SP420, ゆうかん)と
+  // ヨーギラス(Lv.13, SP464, おだやか)のスクリーンショットから画像を直接目視して登録。
+  // 出会ったフィールドはどちらもアンバー渓谷。ヨーギラスはこれまでの個体とは別個体。
+  // 食材はエレズンがモーモーミルク / モーモーミルク / ふといながねぎ、
+  // ヨーギラスがあったかジンジャー / ワカクサ大豆 / マメミート。
+  entry({
+    id: 'chat-import-erezun-20261204',
+    speciesId: 'エレズン',
+    speciesName: 'エレズン',
+    level: 14,
+    nature: 'ゆうかん',
+    medal: 'none',
+    caughtDate: '2026-12-04',
+    capturedTime: '',
+    subSkills: [
+      { level: 10, skill: 'スキル確率アップM' },
+      { level: 25, skill: 'リサーチEXPボーナス' },
+      { level: 50, skill: 'スキルレベルアップS' },
+      { level: 70, skill: 'おてつだいスピードM' },
+      { level: 80, skill: '最大所持数アップM' },
+    ],
+    ingredients: ['モーモーミルク', 'モーモーミルク', 'ふといながねぎ'],
+    specialty: 'skill',
+    berry: 'カゴのみ',
+    adopted: false,
+    imageFileName: '',
+  }),
+  entry({
+    id: 'chat-import-yoogirasu-20261204',
+    speciesId: 'ヨーギラス',
+    speciesName: 'ヨーギラス',
+    level: 13,
+    nature: 'おだやか',
+    medal: 'none',
+    caughtDate: '2026-12-04',
+    capturedTime: '',
+    subSkills: [
+      { level: 10, skill: 'げんき回復ボーナス' },
+      { level: 25, skill: 'おてつだいボーナス' },
+      { level: 50, skill: '最大所持数アップM' },
+      { level: 70, skill: 'きのみの数S' },
+      { level: 80, skill: 'リサーチEXPボーナス' },
+    ],
+    ingredients: ['あったかジンジャー', 'ワカクサ大豆', 'マメミート'],
+    specialty: 'ingredient',
+    berry: 'オボンのみ',
+    adopted: false,
+    imageFileName: '',
+  }),
 ];
