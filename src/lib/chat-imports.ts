@@ -2254,4 +2254,54 @@ export const CHAT_IMPORTED_ENTRIES: PokemonEntry[] = [
     adopted: false,
     imageFileName: '',
   }),
+  // 2026-12-09 チャットに貼り付けられたナックラー(Lv.13, SP486, れいせい)の
+  // スクリーンショットから画像を直接目視して登録。既存のナックラーとは別個体。
+  // 食材はつやつやアボカド / つやつやアボカド / ワカクサ大豆。
+  entry({
+    id: 'chat-import-nakkuraa-20261207',
+    speciesId: 'ナックラー',
+    speciesName: 'ナックラー',
+    level: 13,
+    nature: 'れいせい',
+    medal: 'none',
+    caughtDate: '2026-12-07',
+    capturedTime: '',
+    subSkills: [
+      { level: 10, skill: 'おてつだいボーナス' },
+      { level: 25, skill: 'ゆめのかけらボーナス' },
+      { level: 50, skill: 'げんき回復ボーナス' },
+      { level: 70, skill: '食材確率アップM' },
+      { level: 80, skill: '最大所持数アップS' },
+    ],
+    ingredients: ['つやつやアボカド', 'つやつやアボカド', 'ワカクサ大豆'],
+    specialty: 'ingredient',
+    berry: 'フィラのみ',
+    adopted: false,
+    imageFileName: '',
+  }),
+  // 2026-12-09 チャットに貼り付けられたヨーギラス(Lv.13, SP450, おくびょう)の
+  // スクリーンショットから画像を直接目視して登録。既存のヨーギラスとは別個体。
+  // 食材はあったかジンジャー / ワカクサ大豆 / マメミート。
+  entry({
+    id: 'chat-import-yoogirasu-20261207',
+    speciesId: 'ヨーギラス',
+    speciesName: 'ヨーギラス',
+    level: 13,
+    nature: 'おくびょう',
+    medal: 'none',
+    caughtDate: '2026-12-07',
+    capturedTime: '',
+    subSkills: [
+      { level: 10, skill: 'ゆめのかけらボーナス' },
+      { level: 25, skill: 'スキルレベルアップS' },
+      { level: 50, skill: '食材確率アップS' },
+      { level: 70, skill: '最大所持数アップS' },
+      { level: 80, skill: 'おてつだいスピードS' },
+    ],
+    ingredients: ['あったかジンジャー', 'ワカクサ大豆', 'マメミート'],
+    specialty: 'ingredient',
+    berry: 'オボンのみ',
+    adopted: false,
+    imageFileName: '',
+  }),
 ];
