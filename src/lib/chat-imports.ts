@@ -2229,4 +2229,29 @@ export const CHAT_IMPORTED_ENTRIES: PokemonEntry[] = [
     adopted: false,
     imageFileName: '',
   }),
+  // 2026-12-09 チャットに貼り付けられたキモリ(Lv.14, SP586, れいせい)の
+  // スクリーンショットから画像を直接目視して登録。既存のキモリとは別個体。
+  // 食材はとくせんエッグ / めざましコーヒー / めざましコーヒー。
+  entry({
+    id: 'chat-import-kimori-20261209',
+    speciesId: 'キモリ',
+    speciesName: 'キモリ',
+    level: 14,
+    nature: 'れいせい',
+    medal: 'none',
+    caughtDate: '2026-12-09',
+    capturedTime: '',
+    subSkills: [
+      { level: 10, skill: 'きのみの数S' },
+      { level: 25, skill: 'スキル確率アップS' },
+      { level: 50, skill: 'おてつだいボーナス' },
+      { level: 70, skill: 'おてつだいスピードS' },
+      { level: 80, skill: '最大所持数アップS' },
+    ],
+    ingredients: ['とくせんエッグ', 'めざましコーヒー', 'めざましコーヒー'],
+    specialty: 'skill',
+    berry: 'ドリのみ',
+    adopted: false,
+    imageFileName: '',
+  }),
 ];
