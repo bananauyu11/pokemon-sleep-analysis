@@ -2181,4 +2181,52 @@ export const CHAT_IMPORTED_ENTRIES: PokemonEntry[] = [
     adopted: false,
     imageFileName: '',
   }),
+  // 2026-12-08/09 チャットに貼り付けられたゴクリン2匹(SP386/Lv.14でうっかりや、
+  // SP421/Lv.13でさみしがり)のスクリーンショットから画像を直接目視して登録。
+  // これまでのゴクリンとは別個体。出会ったフィールドはどちらもシアンの砂浜。
+  // 食材はどちらもワカクサ大豆 / あじわいキノコ / ワカクサ大豆。
+  entry({
+    id: 'chat-import-gokurin-20261208',
+    speciesId: 'ゴクリン',
+    speciesName: 'ゴクリン',
+    level: 14,
+    nature: 'うっかりや',
+    medal: 'none',
+    caughtDate: '2026-12-08',
+    capturedTime: '',
+    subSkills: [
+      { level: 10, skill: '最大所持数アップL' },
+      { level: 25, skill: 'スキル確率アップS' },
+      { level: 50, skill: 'スキル確率アップM' },
+      { level: 70, skill: 'スキルレベルアップS' },
+      { level: 80, skill: '最大所持数アップM' },
+    ],
+    ingredients: ['ワカクサ大豆', 'あじわいキノコ', 'ワカクサ大豆'],
+    specialty: 'skill',
+    berry: 'カゴのみ',
+    adopted: false,
+    imageFileName: '',
+  }),
+  entry({
+    id: 'chat-import-gokurin-20261209',
+    speciesId: 'ゴクリン',
+    speciesName: 'ゴクリン',
+    level: 13,
+    nature: 'さみしがり',
+    medal: 'none',
+    caughtDate: '2026-12-09',
+    capturedTime: '',
+    subSkills: [
+      { level: 10, skill: '最大所持数アップL' },
+      { level: 25, skill: 'おてつだいスピードS' },
+      { level: 50, skill: 'スキルレベルアップS' },
+      { level: 70, skill: 'スキル確率アップS' },
+      { level: 80, skill: 'おてつだいスピードM' },
+    ],
+    ingredients: ['ワカクサ大豆', 'あじわいキノコ', 'ワカクサ大豆'],
+    specialty: 'skill',
+    berry: 'カゴのみ',
+    adopted: false,
+    imageFileName: '',
+  }),
 ];
