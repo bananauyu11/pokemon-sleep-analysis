@@ -2304,4 +2304,54 @@ export const CHAT_IMPORTED_ENTRIES: PokemonEntry[] = [
     adopted: false,
     imageFileName: '',
   }),
+  // 2026-12-10 チャットに貼り付けられたメタモン(Lv.22, SP700, のうてんき)の
+  // スクリーンショットから画像を直接目視して登録。
+  // 食材はピュアなオイル / ふといながねぎ / ふといながねぎ。
+  entry({
+    id: 'chat-import-metamon-20261210',
+    speciesId: 'メタモン',
+    speciesName: 'メタモン',
+    level: 22,
+    nature: 'のうてんき',
+    medal: 'none',
+    caughtDate: '2026-12-10',
+    capturedTime: '',
+    subSkills: [
+      { level: 10, skill: 'おてつだいスピードS' },
+      { level: 25, skill: 'スキル確率アップS' },
+      { level: 50, skill: '最大所持数アップM' },
+      { level: 70, skill: '食材確率アップS' },
+      { level: 80, skill: '食材確率アップM' },
+    ],
+    ingredients: ['ピュアなオイル', 'ふといながねぎ', 'ふといながねぎ'],
+    specialty: 'ingredient',
+    berry: 'キーのみ',
+    adopted: false,
+    imageFileName: '',
+  }),
+  // 2026-12-10 チャットに貼り付けられたコダック(Lv.14, SP425, おくびょう)の
+  // スクリーンショットから画像を直接目視して登録。
+  // 食材はリラックスカカオ / リラックスカカオ / マメミート。
+  entry({
+    id: 'chat-import-kodakku-20261210',
+    speciesId: 'コダック',
+    speciesName: 'コダック',
+    level: 14,
+    nature: 'おくびょう',
+    medal: 'none',
+    caughtDate: '2026-12-10',
+    capturedTime: '',
+    subSkills: [
+      { level: 10, skill: 'げんき回復ボーナス' },
+      { level: 25, skill: '食材確率アップM' },
+      { level: 50, skill: 'きのみの数S' },
+      { level: 70, skill: 'スキルレベルアップS' },
+      { level: 80, skill: '食材確率アップS' },
+    ],
+    ingredients: ['リラックスカカオ', 'リラックスカカオ', 'マメミート'],
+    specialty: 'skill',
+    berry: 'オレンのみ',
+    adopted: false,
+    imageFileName: '',
+  }),
 ];
