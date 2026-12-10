@@ -2354,4 +2354,29 @@ export const CHAT_IMPORTED_ENTRIES: PokemonEntry[] = [
     adopted: false,
     imageFileName: '',
   }),
+  // 2026-12-10 チャットに貼り付けられたゴクリン(Lv.13, SP406, しんちょう)の
+  // スクリーンショットから画像を直接目視して登録。既存のゴクリンとは別個体。
+  // 食材はワカクサ大豆 x3。
+  entry({
+    id: 'chat-import-gokurin-20261211',
+    speciesId: 'ゴクリン',
+    speciesName: 'ゴクリン',
+    level: 13,
+    nature: 'しんちょう',
+    medal: 'none',
+    caughtDate: '2026-12-11',
+    capturedTime: '',
+    subSkills: [
+      { level: 10, skill: 'おてつだいスピードS' },
+      { level: 25, skill: 'おてつだいスピードM' },
+      { level: 50, skill: '食材確率アップM' },
+      { level: 70, skill: '最大所持数アップM' },
+      { level: 80, skill: '食材確率アップS' },
+    ],
+    ingredients: ['ワカクサ大豆', 'ワカクサ大豆', 'ワカクサ大豆'],
+    specialty: 'skill',
+    berry: 'カゴのみ',
+    adopted: false,
+    imageFileName: '',
+  }),
 ];
