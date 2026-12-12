@@ -2379,4 +2379,29 @@ export const CHAT_IMPORTED_ENTRIES: PokemonEntry[] = [
     adopted: false,
     imageFileName: '',
   }),
+  // 2026-12-12 チャットに貼り付けられたヤドン(Lv.13, SP454, いじっぱり)の
+  // スクリーンショットから画像を直接目視して登録。
+  // 食材はリラックスカカオ / おいしいシッポ / おいしいシッポ。
+  entry({
+    id: 'chat-import-yadon-20261212',
+    speciesId: 'ヤドン',
+    speciesName: 'ヤドン',
+    level: 13,
+    nature: 'いじっぱり',
+    medal: 'none',
+    caughtDate: '2026-12-12',
+    capturedTime: '',
+    subSkills: [
+      { level: 10, skill: 'スキル確率アップS' },
+      { level: 25, skill: '最大所持数アップS' },
+      { level: 50, skill: '食材確率アップS' },
+      { level: 70, skill: '最大所持数アップM' },
+      { level: 80, skill: 'おてつだいスピードM' },
+    ],
+    ingredients: ['リラックスカカオ', 'おいしいシッポ', 'おいしいシッポ'],
+    specialty: 'skill',
+    berry: 'オレンのみ',
+    adopted: false,
+    imageFileName: '',
+  }),
 ];
