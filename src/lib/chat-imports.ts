@@ -2404,4 +2404,29 @@ export const CHAT_IMPORTED_ENTRIES: PokemonEntry[] = [
     adopted: false,
     imageFileName: '',
   }),
+  // 2026-12-13 チャットに貼り付けられたヤドン(Lv.13, SP471, きまぐれ)の
+  // スクリーンショットから画像を直接目視して登録。SP454のヤドンとは別個体。
+  // 食材はリラックスカカオ / リラックスカカオ / あんみんトマト。
+  entry({
+    id: 'chat-import-yadon-20261213',
+    speciesId: 'ヤドン',
+    speciesName: 'ヤドン',
+    level: 13,
+    nature: 'きまぐれ',
+    medal: 'none',
+    caughtDate: '2026-12-13',
+    capturedTime: '',
+    subSkills: [
+      { level: 10, skill: 'ゆめのかけらボーナス' },
+      { level: 25, skill: '最大所持数アップS' },
+      { level: 50, skill: 'おてつだいスピードS' },
+      { level: 70, skill: 'スキル確率アップS' },
+      { level: 80, skill: '食材確率アップS' },
+    ],
+    ingredients: ['リラックスカカオ', 'リラックスカカオ', 'あんみんトマト'],
+    specialty: 'skill',
+    berry: 'オレンのみ',
+    adopted: false,
+    imageFileName: '',
+  }),
 ];
