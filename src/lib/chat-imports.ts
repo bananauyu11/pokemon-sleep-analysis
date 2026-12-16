@@ -2429,4 +2429,54 @@ export const CHAT_IMPORTED_ENTRIES: PokemonEntry[] = [
     adopted: false,
     imageFileName: '',
   }),
+  // 2026-12-16 チャットに貼り付けられたピンプク(Lv.15, SP424, いじっぱり)の
+  // スクリーンショットから画像を直接目視して登録。既存のピンプクとは別個体。
+  // 食材はとくせんエッグ x3。
+  entry({
+    id: 'chat-import-pinpuku-20261217',
+    speciesId: 'ピンプク',
+    speciesName: 'ピンプク',
+    level: 15,
+    nature: 'いじっぱり',
+    medal: 'none',
+    caughtDate: '2026-12-17',
+    capturedTime: '',
+    subSkills: [
+      { level: 10, skill: '睡眠EXPボーナス' },
+      { level: 25, skill: 'おてつだいボーナス' },
+      { level: 50, skill: '食材確率アップS' },
+      { level: 70, skill: 'スキルレベルアップS' },
+      { level: 80, skill: 'げんき回復ボーナス' },
+    ],
+    ingredients: ['とくせんエッグ', 'とくせんエッグ', 'とくせんエッグ'],
+    specialty: 'ingredient',
+    berry: 'キーのみ',
+    adopted: false,
+    imageFileName: '',
+  }),
+  // 2026-12-16 チャットに貼り付けられたヨーギラス(Lv.13, SP489, ひかえめ)の
+  // スクリーンショットから画像を直接目視して登録。既存のヨーギラスとは別個体。
+  // 食材はあったかジンジャー / ワカクサ大豆 / マメミート。
+  entry({
+    id: 'chat-import-yoogirasu-20261216',
+    speciesId: 'ヨーギラス',
+    speciesName: 'ヨーギラス',
+    level: 13,
+    nature: 'ひかえめ',
+    medal: 'none',
+    caughtDate: '2026-12-16',
+    capturedTime: '',
+    subSkills: [
+      { level: 10, skill: 'ゆめのかけらボーナス' },
+      { level: 25, skill: '最大所持数アップS' },
+      { level: 50, skill: '食材確率アップM' },
+      { level: 70, skill: '最大所持数アップM' },
+      { level: 80, skill: 'スキル確率アップM' },
+    ],
+    ingredients: ['あったかジンジャー', 'ワカクサ大豆', 'マメミート'],
+    specialty: 'ingredient',
+    berry: 'オボンのみ',
+    adopted: false,
+    imageFileName: '',
+  }),
 ];
