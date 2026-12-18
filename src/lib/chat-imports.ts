@@ -2554,4 +2554,29 @@ export const CHAT_IMPORTED_ENTRIES: PokemonEntry[] = [
     adopted: false,
     imageFileName: '',
   }),
+  // 2026-12-19 チャットに貼り付けられたチゴラス(Lv.15, SP416, おとなしい)の
+  // スクリーンショットから画像を直接目視して登録。
+  // 食材はマメミート / マメミート / とくせんリンゴ。
+  entry({
+    id: 'chat-import-chigorasu-20261219',
+    speciesId: 'チゴラス',
+    speciesName: 'チゴラス',
+    level: 15,
+    nature: 'おとなしい',
+    medal: 'none',
+    caughtDate: '2026-12-19',
+    capturedTime: '',
+    subSkills: [
+      { level: 10, skill: 'スキル確率アップM' },
+      { level: 25, skill: '食材確率アップS' },
+      { level: 50, skill: 'おてつだいスピードS' },
+      { level: 70, skill: 'スキル確率アップS' },
+      { level: 80, skill: '最大所持数アップS' },
+    ],
+    ingredients: ['マメミート', 'マメミート', 'とくせんリンゴ'],
+    specialty: 'berry',
+    berry: 'オボンのみ',
+    adopted: false,
+    imageFileName: '',
+  }),
 ];
