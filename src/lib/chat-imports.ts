@@ -2529,4 +2529,29 @@ export const CHAT_IMPORTED_ENTRIES: PokemonEntry[] = [
     adopted: false,
     imageFileName: '',
   }),
+  // 2026-12-18 チャットに貼り付けられたネイティ(Lv.13, SP590, ゆうかん)の
+  // スクリーンショットから画像を直接目視して登録。既存のネイティとは別個体。
+  // 食材はとくせんエッグ / リラックスカカオ / リラックスカカオ。
+  entry({
+    id: 'chat-import-neity-20261218',
+    speciesId: 'ネイティ',
+    speciesName: 'ネイティ',
+    level: 13,
+    nature: 'ゆうかん',
+    medal: 'none',
+    caughtDate: '2026-12-18',
+    capturedTime: '',
+    subSkills: [
+      { level: 10, skill: 'きのみの数S' },
+      { level: 25, skill: 'スキルレベルアップS' },
+      { level: 50, skill: '食材確率アップS' },
+      { level: 70, skill: 'おてつだいスピードS' },
+      { level: 80, skill: '食材確率アップM' },
+    ],
+    ingredients: ['とくせんエッグ', 'リラックスカカオ', 'リラックスカカオ'],
+    specialty: 'berry',
+    berry: 'マゴのみ',
+    adopted: false,
+    imageFileName: '',
+  }),
 ];
