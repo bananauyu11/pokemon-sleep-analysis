@@ -2479,4 +2479,54 @@ export const CHAT_IMPORTED_ENTRIES: PokemonEntry[] = [
     adopted: false,
     imageFileName: '',
   }),
+  // 2026-12-18 チャットに貼り付けられたナックラー(Lv.14, SP458, ひかえめ)の
+  // スクリーンショットから画像を直接目視して登録。既存のナックラーとは別個体。
+  // 食材はつやつやアボカド x3。
+  entry({
+    id: 'chat-import-nakkuraa-20261218',
+    speciesId: 'ナックラー',
+    speciesName: 'ナックラー',
+    level: 14,
+    nature: 'ひかえめ',
+    medal: 'none',
+    caughtDate: '2026-12-18',
+    capturedTime: '',
+    subSkills: [
+      { level: 10, skill: '睡眠EXPボーナス' },
+      { level: 25, skill: 'おてつだいスピードS' },
+      { level: 50, skill: '最大所持数アップS' },
+      { level: 70, skill: 'げんき回復ボーナス' },
+      { level: 80, skill: '食材確率アップM' },
+    ],
+    ingredients: ['つやつやアボカド', 'つやつやアボカド', 'つやつやアボカド'],
+    specialty: 'ingredient',
+    berry: 'フィラのみ',
+    adopted: false,
+    imageFileName: '',
+  }),
+  // 2026-12-18 チャットに貼り付けられたタツベイ(Lv.13, SP479, わんぱく)の
+  // スクリーンショットから画像を直接目視して登録。既存のタツベイとは別個体。
+  // 食材はほっこりポテト / あったかジンジャー / ほっこりポテト。
+  entry({
+    id: 'chat-import-tatsubei-20261218',
+    speciesId: 'タツベイ',
+    speciesName: 'タツベイ',
+    level: 13,
+    nature: 'わんぱく',
+    medal: 'none',
+    caughtDate: '2026-12-18',
+    capturedTime: '',
+    subSkills: [
+      { level: 10, skill: 'スキル確率アップS' },
+      { level: 25, skill: 'おてつだいスピードS' },
+      { level: 50, skill: 'スキル確率アップM' },
+      { level: 70, skill: 'ゆめのかけらボーナス' },
+      { level: 80, skill: '食材確率アップS' },
+    ],
+    ingredients: ['ほっこりポテト', 'あったかジンジャー', 'ほっこりポテト'],
+    specialty: 'berry',
+    berry: 'ヤチェのみ',
+    adopted: false,
+    imageFileName: '',
+  }),
 ];
